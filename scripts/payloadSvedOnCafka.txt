@@ -1,0 +1,104 @@
+[
+    {
+        "customerId": 83395960,
+        "firstName": "Eric",
+        "lastName": "Mckinney",
+        "birthDay": 26,
+        "birthMonth": 4,
+        "birthYear": 1933,
+        "email": "Eric.Mckinney@ErQdkV.edu",
+        "addressDto": {
+            "streetNumber": "900",
+            "streetName": "Pine South",
+            "city": "Centerville",
+            "state": "WV",
+            "country": "United States"
+        },
+        "receivedAt": "2026-06-23T05:00:22.175"
+    },
+    {
+        "customerId": 83395979,
+        "firstName": "Steve",
+        "lastName": "Houser",
+        "birthDay": 2,
+        "birthMonth": 7,
+        "birthYear": 1954,
+        "email": "Steve.Houser@4YtRdOJHL7ZSld5Gai.com",
+        "addressDto": {
+            "streetNumber": "581",
+            "streetName": "Lake Main",
+            "city": "Lincoln",
+            "state": "GA",
+            "country": "United States"
+        },
+        "receivedAt": "2026-06-23T05:10:20.443"
+    },
+    {
+        "customerId": 1,
+        "firstName": "Javier",
+        "lastName": "Lewis",
+        "birthDay": 9,
+        "birthMonth": 12,
+        "birthYear": 1936,
+        "email": "Javier.Lewis@VFAxlnZEvOx.org",
+        "addressDto": {
+            "streetNumber": "787",
+            "streetName": "3rd Lakeview",
+            "city": "Salem",
+            "state": "SD",
+            "country": "United States"
+        },
+        "receivedAt": "2026-06-23T12:26:29.532"
+    },
+    {
+        "customerId": 21324324,
+        "firstName": "Frank",
+        "lastName": null,
+        "birthDay": 24,
+        "birthMonth": 6,
+        "birthYear": 1982,
+        "email": "Frank.Bower@Z3X1FhnG.com",
+        "addressDto": {
+            "streetNumber": "367",
+            "streetName": "East 3rd",
+            "city": "Sulphur Springs",
+            "state": "NV",
+            "country": "United States"
+        },
+        "receivedAt": "2026-06-23T12:26:29.922"
+    },
+    {
+        "customerId": 1235453,
+        "firstName": "Jose",
+        "lastName": "Watt",
+        "birthDay": 11,
+        "birthMonth": 7,
+        "birthYear": 1988,
+        "email": "Jose.Watt@mDP1.edu",
+        "addressDto": {
+            "streetNumber": "593",
+            "streetName": "Washington 14th",
+            "city": "Oakland",
+            "state": "IN",
+            "country": "United States"
+        },
+        "receivedAt": "2026-06-23T12:28:22.504"
+    },
+    {
+        "customerId": 1242,
+        "firstName": "Daniel",
+        "lastName": "Bishop",
+        "birthDay": 27,
+        "birthMonth": 10,
+        "birthYear": 1937,
+        "email": "Daniel.Bishop@8Pdy8BiQAa.edu",
+        "addressDto": {
+            "streetNumber": "415",
+            "streetName": "Walnut Franklin",
+            "city": "Riverside",
+            "state": "KS",
+            "country": "United States"
+        },
+        "receivedAt": "2026-06-23T12:29:00.404"
+    }
+]

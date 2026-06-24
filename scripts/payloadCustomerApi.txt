@@ -1,0 +1,16 @@
+{
+    "customerId": 73440861,
+    "firstName": "Sonia",
+    "lastName": "Roberts",
+    "birthDay": 4,
+    "birthMonth": 12,
+    "birthYear": 1942,
+    "email": "Sonia.Roberts@k.org",
+    "addressDto": {
+        "streetNumber": "741",
+        "streetName": "1st North",
+        "city": "Mount Vernon",
+        "state": "IL",
+        "country": "United States"
+    }
+}
