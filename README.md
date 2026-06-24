@@ -1,7 +1,7 @@
 Customer Data 
 
 OverView
-Customer Data Pipeline is a microservice project divided in two microservices, the first one called "customerapi" is in charge of making queries to Snowflake in order to retrieve information from customers and also works as a producer by the implementation of Kafka, publishing customer events to Kafka.
+Customer Data is a microservice project divided in two microservices, the first one called "customerapi" is in charge of making queries to Snowflake in order to retrieve information from customers and also works as a producer by the implementation of Kafka, publishing customer events to Kafka.
 The second microservice called "kafkaconsumer" is in charge of consuming those customer events from Kafka and storing that information in MongoDB, adding a receivedAt field in order to persist the record and make it available for later queries.
 
 Project Structure
