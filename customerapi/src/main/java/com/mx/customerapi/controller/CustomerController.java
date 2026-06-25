@@ -1,6 +1,7 @@
 package com.mx.customerapi.controller;
 
 import com.mx.customerapi.dto.CustomerDto;
+import com.mx.customerapi.response.CustomerResponse;
 import com.mx.customerapi.service.ICustomerService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
@@ -20,7 +21,7 @@ public class CustomerController {
     }
 
     @GetMapping
-    public List<CustomerDto> getAllCustomers(@RequestParam(defaultValue = "0") int page,@RequestParam(defaultValue = "10") int size){
+    public List<CustomerResponse> getAllCustomers(@RequestParam(defaultValue = "0") int page, @RequestParam(defaultValue = "10") int size){
         return customerService.getCustomers( page, size);
     }
     @GetMapping("/fetch/{id}")

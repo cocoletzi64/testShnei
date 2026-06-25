@@ -1,7 +1,6 @@
 package com.mx.kafkaconsumer.consumer;
 
-import com.mx.kafkaconsumer.dto.CustomerDto;
-import com.mx.kafkaconsumer.dto.mongo.CustomerMongoDto;
+import com.mx.kafkaconsumer.model.CustomerData;
 import com.mx.kafkaconsumer.repository.ICustomerReposiotry;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -19,30 +18,28 @@ public class KafkaConsumer {
     @KafkaListener(
             topics = "customer-topic",
             groupId = "customer-group")
-    public void consume(CustomerDto customerDto) {
+    public void consume (CustomerData customerData) {
 
-        log.info("Received CustomerDto: {}", customerDto);
+        log.info("Received CustomerDto: {}", customerData);
 
         try {
-            CustomerMongoDto customerMongoDto =
-                    new CustomerMongoDto(
-                            customerDto.customerId(),
-                            customerDto.firstName(),
-                            customerDto.lastName(),
-                            customerDto.birthDay(),
-                            customerDto.birthMonth(),
-                            customerDto.birthYear(),
-                            customerDto.email(),
-                            customerDto.addressDto(),
-                            LocalDateTime.now()
-                    );
+            CustomerData customer=new CustomerData();
+            customer.setCustomerId(customerData.getCustomerId());
+            customer.setFirstName(customerData.getFirstName());
+            customer.setLastName(customerData.getLastName());
+            customer.setBirthDay(customerData.getBirthDay());
+            customer.setBirthMonth(customerData.getBirthMonth());
+            customer.setBirthYear(customerData.getBirthYear());
+            customer.setEmail(customerData.getEmail());
+            customer.setAddressData(customerData.getAddressData());
+            customer.setReceivedAt(LocalDateTime.now());
 
-            repository.save(customerMongoDto);
+            repository.save(customer);
 
-            log.info("Customer with id {} saved successfully", customerMongoDto.customerId());
+            log.info("Customer with id {} saved successfully", customer.getCustomerId());
 
         }catch (Exception e){
-            log.error("error saving customer {}",customerDto.customerId(),e);
+            log.error("error saving customer {}",customerData.getCustomerId(),e);
         }
     }
 

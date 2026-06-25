@@ -1,7 +1,6 @@
 package com.mx.kafkaconsumer.controller;
 
-import com.mx.kafkaconsumer.dto.mongo.CustomerMongoDto;
-import com.mx.kafkaconsumer.service.CustomerMongoService;
+import com.mx.kafkaconsumer.reponse.mongo.CustomerMongoResponse;
 import com.mx.kafkaconsumer.service.ICustomerMongoService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -16,7 +15,7 @@ public class CustomerController {
     private final ICustomerMongoService customerMongoService;
 
     @GetMapping("/api/customers/mongo")
-    public List<CustomerMongoDto> getCustomers(){
+    public List<CustomerMongoResponse> getCustomers(){
         return customerMongoService.getCustomersMongo();
     }
 }

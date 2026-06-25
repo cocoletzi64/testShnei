@@ -1,7 +1,10 @@
 package com.mx.kafkaconsumer.service;
 
 
-import com.mx.kafkaconsumer.dto.mongo.CustomerMongoDto;
+//import com.mx.kafkaconsumer.dto.mongo.CustomerMongoDto;
+import com.mx.kafkaconsumer.mapper.CustomerDataMapper;
+import com.mx.kafkaconsumer.model.CustomerData;
+import com.mx.kafkaconsumer.reponse.mongo.CustomerMongoResponse;
 import com.mx.kafkaconsumer.repository.ICustomerReposiotry;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -15,15 +18,23 @@ import java.util.List;
 public class CustomerMongoService implements ICustomerMongoService {
 
     private final ICustomerReposiotry repository;
+    private final CustomerDataMapper customerDataMapper;
 
-    public List<CustomerMongoDto> getCustomersMongo(){
+    public List<CustomerMongoResponse> getCustomersMongo(){
 
         log.info("Starting process getCustomersMongo");
 
-        List <CustomerMongoDto> listCustomersMongo = repository.findAll();
+        List <CustomerData> listCustomersMongo = repository.findAll();
+
 
         log.info("Ending process getCustomersMongo");
 
-        return listCustomersMongo;
+
+  List<CustomerMongoResponse> response=listCustomersMongo
+          .stream()
+          .map(customerDataMapper::toResponse)
+          .toList();
+
+        return response;
     }
 }
